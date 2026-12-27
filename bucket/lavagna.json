@@ -1,19 +1,19 @@
 {
-    "version": "1.10.1",
+    "version": "1.10.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lavagna-ai/lavagna-cli/releases/download/v1.10.1/lavagna_1.10.1_windows_amd64.zip",
+            "url": "https://github.com/lavagna-ai/lavagna-cli/releases/download/v1.10.2/lavagna_1.10.2_windows_amd64.zip",
             "bin": [
                 "lavagna.exe"
             ],
-            "hash": "b5f97164329bc662f78f5c7775618082962d2d560b33e33d7246b6ddb1f7167c"
+            "hash": "8442c0d46f16fa4f09e1caf77b652ce3991c43b6acb1d8fdc50858f5c4f1228d"
         },
         "arm64": {
-            "url": "https://github.com/lavagna-ai/lavagna-cli/releases/download/v1.10.1/lavagna_1.10.1_windows_arm64.zip",
+            "url": "https://github.com/lavagna-ai/lavagna-cli/releases/download/v1.10.2/lavagna_1.10.2_windows_arm64.zip",
             "bin": [
                 "lavagna.exe"
             ],
-            "hash": "d08d5f5da4d1cdeea2e44fba29c9cbf5fc21fd4a7aef19c787fea27bb9006eee"
+            "hash": "412a76de74e3c692a44c212560ebdeb00eccfbac50e91074be61a33e334a54ce"
         }
     },
     "homepage": "https://github.com/lavagna-ai/lavagna-cli",
